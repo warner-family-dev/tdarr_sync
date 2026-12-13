@@ -28,6 +28,7 @@ All notable changes to this project will be documented in this file.
 - Disabled redirects for Tdarr API requests so configured destinations cannot redirect status checks to another host.
 
 ### Security
+- Updated the frontend tooling dependencies `cross-spawn` to 7.1.2 and `minimatch` to 11.0.10 to address Dependabot alerts #24–26 and an additional cross-spawn advisory (GHSA-ghv9-86vm-4v8m).
 - Removed build-only `pip` from the runtime container so its vulnerable vendored `msgpack` and `setuptools` copies are not shipped in the production image.
 - Remediated the production Next.js, PostCSS, and Sharp advisories by pinning fixed releases and verified that the production frontend and Python dependency audits report no known vulnerabilities.
 - Removed the vulnerable legacy ESLint dependency path and verified the replacement frontend lockfile reports no known npm vulnerabilities.
